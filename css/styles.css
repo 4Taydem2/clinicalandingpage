@@ -580,7 +580,7 @@ section.main{
 }
 .duvidas-container{
     display:grid;
-    align-items: start;
+    align-items: center;
     grid-template-columns: 1.15fr 0.95fr;
     max-width: 116rem;
     margin: 0 auto;
@@ -773,6 +773,7 @@ section.main{
     justify-content: center;
     text-align: center;
     padding: 2.5rem;
+    padding: 2.5rem;
 }
 
 .botao-container h4{
@@ -877,6 +878,7 @@ section.main{
 
     .close-menu:checked~.menu-content {
         display:flex;
+        overflow-y: auto
 
     }
     .close-menu:checked~.menu-content ul {
