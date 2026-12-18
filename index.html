@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wdth,wght@0,75..100,300..800;1,75..100,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Clinica Landing Page</title>
+</head>
+<body class="main">
+    
+    <header id="cabecalho" class="cabecalho">
+        <aside class="menu">
+             <input id="close-menu" class="close-menu" type="checkbox" aria-label="Close menu" role="button">
+                <label class="close-menu-label" for="close-menu" title="close menu"></label>
+            <div  class="menu-content">
+                <a class="logo" href="#"><span class="decologo">V</span>Clínica <span class="corlogo">Vitalis</span></a>
+                <nav>
+                    <ul onclick="getElementById('close-menu').checked = false;">
+                        <li><a href="#especialidadesid">Especialidades</a></li>
+                        <li><a href="#sobreid"><span class="sobreaclinica">Sobre a Clínica</span></a></li>
+                        <li><a href="#duvidas-contato">Dúvidas</a></li>
+                        <li><a href="#duvidas-contato" class="contatomenu">Contato</a></li>
+                        
+                    </ul>
+                </nav>
+                <a href="#duvidas-contato" onclick="getElementById('close-menu').checked = false;" class="consultamenu">Agendar consulta</a>
+
+            </div>
+        </aside>            
+    </header>
+    <section id="main" class="main secao main-bg">
+        <div class="main-content main-grid">
+            <div class="main-texto">
+                    <p class="paragrafo1">
+                        Atendimento médico e odontológico integrado
+                    </p>
+                    <h1>
+                        Cuidado completo para a sua saúde com acolhimento e clareza
+                    </h1>
+                    <p class="paragrafo2">
+                        Consultas em clínica geral, especialidades e exames de rotina em um ambiente tranquilo, com horários pontuais e acompanhamento próximo em cada etapa.
+                    </p>
+                    <div class="main-botoes">
+                        <a href="#duvidas-contato" class="consultamenu2">Agendar consulta</a>
+                        <a href="#especialidadesid" class="especialidades">Ver especialidades</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <p>RESUMO DE ATENDIMENTO</p>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-horario-texto">
+                            <p class="horario">Horário estendido</p>
+                            <p class="card-texto1">Segunda a Sexta • 07:30 às 19:30</p>
+                        </div>
+                        <span class="card-relogio" aria-hidden="true">
+                            <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="9"></circle>
+                                <polyline points="12 7 12 12 15 14"></polyline>
+                            </svg>
+                        </span>
+                    </div>
+                    <ul class="lista-card">
+                        <li><span class="checkmark-card">✓</span>Retorno clínico incluído em até 15 dias</li>
+                        <li><span class="checkmark-card">✓</span>Coleta laboratorial integrada no mesmo endereço</li>
+                        <li><span class="checkmark-card">✓</span>Atendimento particular e principais convênios</li>
+                    </ul>
+                    <div class="card-footer">
+                        <p>Confirmação rápida via WhatsApp</p>
+                        <p><span class="card-destaque">CRM / CRO Ativos</span></p>
+                    </div>
+                </div>        
+            </div>
+    </section>
+    <section id="especialidadesid" class="sec-content secao second-bg">
+        <div class="especialidades-container">
+            <div class="sec-content-header">
+                <div class="sec-content-text">
+                    <h2>Especialidades em um só lugar</h2>
+                </div>
+            </div>
+            <div class="cards2">
+                <div class="card-especialidade">
+                    <span class="icone-especialidade" aria-hidden="true">♡</span>
+                    <p><span class="destaquecard2">Clínica Geral</span></p>
+                    <p class="card-texto2">Avaliação preventiva, check-up anual completo, acompanhamento contínuo e orientação personalizada.</p>
+                    <img class="odonto-espec" src="assets/img/clinicageral.png" alt="Imagem de dois médicos odontologicos performando em um paciente">
+                </div>
+                <div class="card-especialidade">
+                    <span class="icone-especialidade" aria-hidden="true">🛡</span>
+                    <p><span class="destaquecard2">Cardiologia</span></p>
+                    <p class="card-texto2">Prevenção cardiovascular, eletrocardiograma, avaliação pré-operatória e controle de pressão arterial.</p>
+                    <img class="odonto-espec" src="assets/img/cardiologista.png" alt="Imagem de uma médica com um estetoscópio e uma pelúcia de coração.">
+                </div>
+                <div class="card-especialidade">
+                    <span class="icone-especialidade" aria-hidden="true">☺</span>
+                    <p><span class="destaquecard2">Odontologia integrada</span></p>
+                    <p class="card-texto2">Profilaxia, restaurações estéticas e acompanhamento preventivo focado no conforto do paciente.</p>
+                    <img class="odonto-espec" src="assets/img/odontologista.png" alt="Imagem de dois médicos odontologicos performando em um paciente">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="sobreid" class="sobre secao">
+        <div class="sobre-container">
+            <div class="sobre-content">
+                <div class="sobre-texto">
+                    <h2>Cuidado humano aliado à organização clínica</h2>
+                    <p>Nossos consultórios foram projetados para oferecer privacidade, acessibilidade total e comunicação clara entre especialistas, evitando deslocamentos desnecessários.</p>
+                    <img class="sobre-foto" src="assets/img/recepcao.png" alt="Recepção da Clinica">
+                </div>
+                <div class="sobre-cards">
+                    <div class="card-sobre">
+                       <p class="card-destaque-especifico"><span class="sobre-card-destaque">+12 anos</span></p>
+                       <p class="card-texto3">De atuação dedicada ao atendimento clínico multidisciplinar.</p>
+                    </div>
+                    <div class="card-sobre">
+                        <p class="card-destaque-especifico"><span class="sobre-card-destaque">15 min</span></p>
+                        <p class="card-texto3">Tempo médio máximo de espera na recepção para consultas agendadas</p>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="duvidas-contato" class="duvidas-contato secao">
+      <div class="duvidas-container">
+            <div class="perguntas-containter">
+                <h3 class="duvidas-header">Dúvidas frequentes</h3>
+                <details class="perguntas">
+                    <summary class="respostas">
+                        Preciso de encaminhamento médico para agendar?
+                    </summary>
+                    <p>Não. Você pode agendar diretamente na especialidade desejada ou começar por uma avaliação em Clínica Geral.</p>
+
+                </details>
+                <details class="perguntas">
+                    <summary class="respostas">
+                        Quais documentos devo levar no dia da consulta?
+                    </summary>
+                    <p>Documento oficial com foto, carteirinha do convênio (se aplicável) e exames recentes relacionados ao atendimento.</p>
+
+                </details>
+                <details class="perguntas">
+                    <summary class="respostas">
+                        A clínica realiza exames no mesmo local?
+                    </summary>
+                    <p>Sim, contamos com posto de coleta laboratorial e eletrocardiograma integrados à estrutura da clínica.</p>
+                </details>
+            </div>
+            <!-- <form action="" method="get" class="consulta-form">
+                <h4>Pré-agendamento online</h4>
+                <div class="grupo1">
+                    <label for="nome-completo">Nome completo</label>
+                    <input type="text" id="nome-completo" placeholder="Ex.:Mariana Oliveira"name="nome-completo">
+                </div>
+                <div class="campo-grid">
+                            <div class="grupo1">
+                                <label for="numero-tel">WhatsApp/Telefone</label>
+                                <input type="tel" id="numero-tel" placeholder="(43) 99999-0000" name="numero-tel">
+                            </div>
+                        <div class="grupo1">
+                            <label for="opcoes">Especialidade</label>
+                            <select id="opcoes" name="opcoes">
+                                <option value="geral">Clínica Geral</option>
+                                <option value="cardio">Cardiologista</option>
+                                <option value="odonto">Odontologia</option>
+                            </select>
+                        </div>
+                </div>
+                <button class="agendamento" type="submit">Solicitar horário</button>
+            </form> -->
+            <div class="botao-container">
+                <h3>Agendamento rápido</h3>
+                <p>Fale com a recepção e confirme o melhor horário para você</p>
+                <a href="https://wa.me/5543999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20na%20Cl%C3%ADnica%20Vitalis."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="botaowhatsapp">
+                    Agendar consulta por WhatsApp
+                </a>
+                <p><span class="checkmark-card">✓</span>Atendimento rápido e prático</p>
+            </div>
+      </div>
+    </section>
+    <div class="footer1">
+        <footer>
+            <div class="flex-footer">
+            <p><span class="footer-styles">Clínica Integrada Vitalis</span> — <span class="footer-styles2">Rua das Acácias, 420 • Centro</span>
+            </p>
+            <p>© 2026 Todos os direitos reservados.</p>
+            </div>
+
+        </footer>
+    </div>
+</body>
+</html>
