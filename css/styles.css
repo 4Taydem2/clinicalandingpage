@@ -851,6 +851,24 @@ section.main{
         display: none;
         height: 100vh;
     }
+    .card .card-footer {
+         flex-direction: column;
+         flex-wrap: wrap;
+         gap: 0.4rem;
+    }
+    
+    .card .card-footer p {
+         margin-top: 0.4rem;
+    }
+    section.main{
+        padding-top: 6.8rem;
+    }
+    .secao {
+        min-height: auto;
+    }
+    .main-content .main-grid{
+        align-items: start;
+    }
     .close-menu-label{
         display:flex;
         justify-content: center;
