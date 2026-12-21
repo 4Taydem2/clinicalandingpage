@@ -5,5 +5,5 @@
 ## Detalhes
 - Hierarquia visual, seções de especialidades e FAQ com `<details>` e menu hambúrguer para mobile.
 ## Observações
-- As imagens ilustrativas são meramente exemplos de imagens, foram adquiridas do site Unsplash (https://unsplash.com/)
+- As imagens ilustrativas são meramente exemplos de imagens, sendo adquiridas do site Unsplash (https://unsplash.com/)
 - O número de WhatsApp e os dados da clínica são fictícios, usados apenas para representar um site de verdade.
