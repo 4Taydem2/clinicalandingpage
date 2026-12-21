@@ -842,7 +842,7 @@ section.main{
 .close-menu-label{
     display:none;
 }
-@media (max-width: 790px){
+@media (max-width: 812px){
 
   .menu-content .consultamenu{
     padding: 0.85rem;
