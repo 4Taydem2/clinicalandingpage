@@ -842,6 +842,16 @@ section.main{
 .close-menu-label{
     display:none;
 }
+@media (max-width: 790px){
+
+  .menu-content .consultamenu{
+    padding: 0.85rem;
+    font-size: 1.7rem;
+  }
+  .menu-content ul li a{
+    font-size: 1.45rem;
+  }
+}
 @media (max-width:768px){
     .menu-content, .menu-content ul {
         flex-direction: column;
