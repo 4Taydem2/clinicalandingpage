@@ -853,9 +853,12 @@ section.main{
   }
 }
 @media (max-width:768px){
-    .menu-content, .menu-content ul, .consultamenu {
+    .menu-content, .menu-content ul, {
         flex-direction: column;
         justify-content: center;
+    }
+    .consultamenu{
+      margin-left:1.1rem;
     }
     .menu-content {
         display: none;
