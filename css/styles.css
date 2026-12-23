@@ -853,16 +853,16 @@ section.main{
   }
 }
 @media (max-width:768px){
-    .menu-content, .menu-content ul, {
+    .menu-content, .menu-content ul {
         flex-direction: column;
         justify-content: center;
-    }
-    .consultamenu{
-      margin-left:1.1rem;
+        align-items: center;
     }
     .menu-content {
         display: none;
         height: 100vh;
+        padding: 2rem;
+        gap: 3rem;
     }
     .card .card-footer {
          flex-direction: column;
@@ -910,6 +910,11 @@ section.main{
     .close-menu:checked~.menu-content {
         display:flex;
         overflow-y: auto
+
+    }
+      .close-menu:checked~.menu-content .consultamenu {
+      margin: 0;
+      text-align:center;
 
     }
     .close-menu:checked~.menu-content ul {
